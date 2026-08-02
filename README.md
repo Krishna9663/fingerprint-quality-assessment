@@ -228,8 +228,8 @@ Decision Rule
 
 | Score | Result |
 |--------|---------|
-| ≥ 60 | PASS |
-| < 60 | FAIL |
+| ≥ 80 | PASS |
+| < 80 | FAIL |
 
 ---
 
