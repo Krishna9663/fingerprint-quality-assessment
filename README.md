@@ -87,7 +87,7 @@ FingerprintQualityAssessment/
 ```bash
 git clone https://github.com/krishna9663/fingerprint-quality-assessment.git
 
-cd fingerprint_quality_assessment
+cd fingerprint-quality-assessment
 ```
 
 ---
