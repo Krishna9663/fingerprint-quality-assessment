@@ -250,3 +250,6 @@ if __name__ == "__main__":
 
     print(f"Quality Score    : {result['quality_score']}/100")
     print(f"Final Status     : {result['status']}")
+    
+    
+    
