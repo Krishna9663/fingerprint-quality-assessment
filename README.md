@@ -85,7 +85,7 @@ FingerprintQualityAssessment/
 ## 1 Clone the Repository
 
 ```bash
-git clone https://github.com/kamala231/fingerprint_quality_assessment.git
+git clone https://github.com/krishna9663/fingerprint-quality-assessment.git
 
 cd fingerprint_quality_assessment
 ```
