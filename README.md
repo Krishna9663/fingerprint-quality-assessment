@@ -87,7 +87,7 @@ FingerprintQualityAssessment/
 ```bash
 git clone https://github.com/krishna9663/fingerprint-quality-assessment.git
 
-cd fingerprint_quality_assessment
+cd fingerprint-quality-assessment
 ```
 
 ---
@@ -228,8 +228,8 @@ Decision Rule
 
 | Score | Result |
 |--------|---------|
-| ≥ 60 | PASS |
-| < 60 | FAIL |
+| ≥ 80 | PASS |
+| < 80 | FAIL |
 
 ---
 
