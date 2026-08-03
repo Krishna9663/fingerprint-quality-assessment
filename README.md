@@ -8,6 +8,16 @@
 
 ---
 
+# 👨‍💻 Author
+
+**Kamala Lali**
+
+NxtWave Assignment Project
+
+Fingerprint Quality Assessment & Scoring Pipeline
+
+---
+
 ## 📌 Project Overview
 
 The **Fingerprint Quality Assessment & Scoring Pipeline** is a Computer Vision-based application that evaluates the quality of contactless fingerprint images captured using a smartphone camera.
@@ -343,15 +353,6 @@ This project demonstrates knowledge of
 
 ---
 
-# 👨‍💻 Author
-
-**Kamala Lali**
-
-NxtWave Assignment Project
-
-Fingerprint Quality Assessment & Scoring Pipeline
-
----
 
 # 📜 License
 
